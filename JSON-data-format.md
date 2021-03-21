@@ -31,7 +31,7 @@ Here is datasheet to write `country.json` (rename this like `finland.json`) data
                 "Valid":  {
                    "start": "2020-01-01",
                    "end": "2020-01-01"
-                }
+                },
                 "technology": [
                     "LTE"
                 ],
