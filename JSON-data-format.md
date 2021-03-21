@@ -1,4 +1,4 @@
-Here is datasheet to write `country.json` (rename this like `finland.json`) database file in [src/data/countries](https://gitlab.com/mobilespectrum/MobileSpectrum/-/tree/main/src/data/countries) directory.
+Here is datasheet to write `country.json` (rename this like `finland.json`) database file in [src/data/countries](https://github.com/olkitu/Mobilespectrum/tree/main/src/data/countries) directory.
 
 ## Syntax
 
